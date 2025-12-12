@@ -1,0 +1,42 @@
+.navBar {
+    margin: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* min-height: min(100px, 7vh); */
+    height: min(1000px, 4vh);
+    max-height: max(100px, 7vh);
+    padding: 0;
+    position: fixed;
+    background-color: cadetblue;
+    clear: both;
+    display: flex;
+    float: unset;
+    flex-direction: row;
+}
+
+/* section {
+    margin: 0;
+    min-width: min(200px, 20vw);
+    height: 100%;
+    margin: 0;
+} */
+
+
+.navBar > button {
+    margin: 0;
+    min-width: min(200px, 20vw);
+    /* max-height: 4vh; */
+    height: max-content;
+}
+
+.navBar > p {
+    /* min-width: min(200px, 20vw); */
+    /* max-height: 5vh; */
+    /* height: max-content; */
+    height: max-content;
+    /* max-height: 4vh; */
+    padding: 10%;
+    margin: 0;
+    
+}
